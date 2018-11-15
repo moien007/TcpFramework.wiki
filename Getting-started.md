@@ -28,7 +28,7 @@ Nowadays, **async** is preferred over two other. because **blocking** requires a
 
 # Lets begin
 ### Installation
-Install package from [NuGet](https://www.nuget.org/packages/TcpFramework)
+Install `TcpFramework` package from [NuGet](https://www.nuget.org/packages/TcpFramework)
 
 ### Using directives
 Include following `using` directives
@@ -46,15 +46,15 @@ public class TelnetServiceClient : TcpServiceClientBase
 ```
 
 `TcpServiceClientBase` contains all methods to send and receive data. <br/>
-You have to override three main method ( you can done it quickly using Visual Studios **Quick Actions and Refactorings** feature )
-- `OnConnect()` : this method gets called right after creation of class, use it instead of constructor as possible so listener could go for other clients acceptance. call `StartReceive()` here to start the receiver.
+You have to override three main methods ( you can do it quickly using Visual Studios **Quick Actions and Refactorings** feature )
+- `OnConnect()` : this method gets called right after the creation of the class, use it instead of the constructor as possible so the listener could go for other clients acceptance. call `StartReceive()` here to start the receiver.
 - `OnReceive()` : **the receiver** calls this method when socket receives data
 - `OnClose()` : called when connection socket get closed and remote side closes the connections. ( this phrase is only true for basic `TcpServiceClientBase` implementations )
 
-And also there's three properties you have to know
+And also there are three properties you have to know
 - `ClientSocket` : hold clients `Socket`
 - `ClientEndPoint` : hold clients remote IP address and port
-- `ClientService` : the service that client's came from
+- `ClientService` : the service that clients came from
 
 Example: 
 ```
@@ -99,7 +99,7 @@ public class TelentServiceClient : TcpServiceClientBase
 }
 ```
 
-The above example have many **performance** problems but for real scenario [System.IO.Pipelines](https://blogs.msdn.microsoft.com/dotnet/2018/07/09/system-io-pipelines-high-performance-io-in-net/) is recommended to use 
+The above example has many **performance** problems but for real scenario [System.IO.Pipelines](https://blogs.msdn.microsoft.com/dotnet/2018/07/09/system-io-pipelines-high-performance-io-in-net/) is recommended to use 
 
 
 ### Create the service
@@ -113,4 +113,4 @@ Quick and simple
 ```
 
 ### Done
-Your done, but there's more advanced behaviors that you can deep digger into it 
+You are done, but there are more [advanced](https://github.com/moien007/TcpFramework/wiki/Advanced) behaviors that you can deep digger into it 
