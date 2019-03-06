@@ -33,4 +33,4 @@ Install `TcpFramework` package from [NuGet](https://www.nuget.org/packages/TcpFr
 _TODO_
 
 ### Done
-You are done, but there are more [advanced](https://github.com/moien007/TcpFramework/wiki/Advanced) behaviors that you can deep digger into it 
+You are done, but there are more [advanced](https://github.com/moien007/TcpFramework/wiki/Advanced) behaviors that you can dig deeper into it 
